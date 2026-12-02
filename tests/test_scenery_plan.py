@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import script2video as V  # noqa: E402
 import story_schema as S  # noqa: E402
 
-story = json.load(open(os.path.join(V.ANIM, "runs", "s2v_phase5", "story.json"), encoding="utf-8"))  # walk 5, stand 2, wave 5, stand 3, bow 3
+story = json.load(open(os.path.join(V.ANIM, "inputs", "s2v_phase5", "story.json"), encoding="utf-8"))  # walk 5, stand 2, wave 5, stand 3, bow 3
 
 # 1. a story from before the scenery layer ("light" on the scene) still reads
 old = copy.deepcopy(story)

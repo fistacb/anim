@@ -1,0 +1,518 @@
+{
+ "length": 164.0,
+ "bgm": [
+  {
+   "track": "shine",
+   "start": 0.0,
+   "end": 164.0,
+   "pos": 0.0,
+   "in": 1.5,
+   "out": 2.0,
+   "volume": "soft",
+   "file": "Shine_in_the_Next_Phase.mp3",
+   "gain_db": -15.97
+  }
+ ],
+ "se": [
+  {
+   "kind": "walk",
+   "start": 0.0,
+   "end": 4.0,
+   "volume": "normal",
+   "file": "walk-soil1.mp3",
+   "gain_db": 2.25
+  },
+  {
+   "kind": "run",
+   "start": 16.5,
+   "end": 19.5,
+   "volume": "normal",
+   "file": "dash-soil1.mp3",
+   "gain_db": -3.53
+  },
+  {
+   "kind": "shine",
+   "start": 28.5,
+   "end": 31.5,
+   "volume": "normal",
+   "file": "shine4.mp3",
+   "gain_db": -1.12
+  },
+  {
+   "kind": "walk",
+   "start": 48.5,
+   "end": 53.5,
+   "volume": "normal",
+   "file": "walk-soil1.mp3",
+   "gain_db": 2.25
+  },
+  {
+   "kind": "shine",
+   "start": 68.5,
+   "end": 71.5,
+   "volume": "normal",
+   "file": "shine4.mp3",
+   "gain_db": -1.12
+  },
+  {
+   "kind": "shine",
+   "start": 70.5,
+   "end": 73.5,
+   "volume": "normal",
+   "file": "shine4.mp3",
+   "gain_db": -1.12
+  },
+  {
+   "kind": "kira",
+   "start": 77.5,
+   "end": null,
+   "volume": "normal",
+   "file": "kira2.mp3",
+   "gain_db": -1.63
+  },
+  {
+   "kind": "walk",
+   "start": 103.5,
+   "end": 109.5,
+   "volume": "normal",
+   "file": "walk-soil1.mp3",
+   "gain_db": 2.25
+  },
+  {
+   "kind": "shine",
+   "start": 134.5,
+   "end": 137.5,
+   "volume": "normal",
+   "file": "shine4.mp3",
+   "gain_db": -1.12
+  },
+  {
+   "kind": "walk",
+   "start": 146.5,
+   "end": 150.5,
+   "volume": "normal",
+   "file": "walk-soil1.mp3",
+   "gain_db": 2.25
+  }
+ ],
+ "duck": [
+  [
+   6.0,
+   7.504
+  ],
+  [
+   9.5,
+   11.089
+  ],
+  [
+   12.5,
+   14.729
+  ],
+  [
+   19.5,
+   22.775
+  ],
+  [
+   25.5,
+   26.449
+  ],
+  [
+   28.5,
+   31.647
+  ],
+  [
+   33.5,
+   34.833
+  ],
+  [
+   37.5,
+   38.449
+  ],
+  [
+   40.5,
+   43.028
+  ],
+  [
+   44.5,
+   45.748
+  ],
+  [
+   48.5,
+   50.111
+  ],
+  [
+   53.5,
+   56.433
+  ],
+  [
+   59.5,
+   62.071
+  ],
+  [
+   63.5,
+   66.028
+  ],
+  [
+   67.5,
+   69.143
+  ],
+  [
+   70.5,
+   71.748
+  ],
+  [
+   77.5,
+   78.951
+  ],
+  [
+   80.5,
+   84.073
+  ],
+  [
+   88.5,
+   89.449
+  ],
+  [
+   91.5,
+   94.081
+  ],
+  [
+   96.5,
+   98.815
+  ],
+  [
+   100.5,
+   101.449
+  ],
+  [
+   103.5,
+   106.241
+  ],
+  [
+   109.5,
+   110.716
+  ],
+  [
+   113.5,
+   115.569
+  ],
+  [
+   117.5,
+   120.433
+  ],
+  [
+   123.5,
+   126.071
+  ],
+  [
+   127.5,
+   130.028
+  ],
+  [
+   131.5,
+   133.143
+  ],
+  [
+   134.5,
+   135.748
+  ],
+  [
+   138.5,
+   140.964
+  ],
+  [
+   142.5,
+   148.356
+  ],
+  [
+   152.5,
+   155.327
+  ],
+  [
+   157.5,
+   159.729
+  ]
+ ],
+ "voice": [
+  {
+   "kind": "voice",
+   "text": "可愛いいちごをどうぞ",
+   "start": 6.0,
+   "end": null,
+   "file": "2b6cee526cf5a421.wav",
+   "gain_db": 6.7
+  },
+  {
+   "kind": "voice",
+   "text": "それから美味しいお茶も。",
+   "start": 9.5,
+   "end": null,
+   "file": "05dbd122999c2e71.wav",
+   "gain_db": 7.42
+  },
+  {
+   "kind": "voice",
+   "text": "さぁ、お茶会を始めましょう",
+   "start": 12.5,
+   "end": null,
+   "file": "81b74bf718fa054d.wav",
+   "gain_db": 8.77
+  },
+  {
+   "kind": "voice",
+   "text": "しっかりまぜましょ、グラニュー糖と卵と愛",
+   "start": 19.5,
+   "end": null,
+   "file": "3517bf86123ac61d.wav",
+   "gain_db": 8.1
+  },
+  {
+   "kind": "voice",
+   "text": "ぐっぐるぐるる",
+   "start": 25.5,
+   "end": null,
+   "file": "dbb93f02971acb88.wav",
+   "gain_db": 6.28
+  },
+  {
+   "kind": "voice",
+   "text": "ふるった、小麦粉、笑顔に元気も！",
+   "start": 28.5,
+   "end": null,
+   "file": "1b8c1d88588a7755.wav",
+   "gain_db": 8.08
+  },
+  {
+   "kind": "voice",
+   "text": "あなたに届けたい",
+   "start": 33.5,
+   "end": null,
+   "file": "2ce6430da59735e3.wav",
+   "gain_db": 7.08
+  },
+  {
+   "kind": "voice",
+   "text": "ぐっぐるぐるる",
+   "start": 37.5,
+   "end": null,
+   "file": "dbb93f02971acb88.wav",
+   "gain_db": 6.28
+  },
+  {
+   "kind": "voice",
+   "text": "新鮮ミルクに、溶かしたバター！",
+   "start": 40.5,
+   "end": null,
+   "file": "078c5d4151b0ad9d.wav",
+   "gain_db": 8.4
+  },
+  {
+   "kind": "voice",
+   "text": "ふわっと混ぜたら",
+   "start": 44.5,
+   "end": null,
+   "file": "87e71bef1ca7902a.wav",
+   "gain_db": 7.85
+  },
+  {
+   "kind": "voice",
+   "text": "型に入れてオーブンへー",
+   "start": 48.5,
+   "end": null,
+   "file": "239f32b73e81acb0.wav",
+   "gain_db": 7.08
+  },
+  {
+   "kind": "voice",
+   "text": "あなたに届けたい、たくさんのスウィーティー",
+   "start": 53.5,
+   "end": null,
+   "file": "df9d2eacace6bf01.wav",
+   "gain_db": 9.23
+  },
+  {
+   "kind": "voice",
+   "text": "たくさんみせてよ、すてきなスマイル",
+   "start": 59.5,
+   "end": null,
+   "file": "f89d6eebe2906f79.wav",
+   "gain_db": 9.04
+  },
+  {
+   "kind": "voice",
+   "text": "あなたに伝えたい、このたくさんの！",
+   "start": 63.5,
+   "end": null,
+   "file": "72c456124a00825b.wav",
+   "gain_db": 8.4
+  },
+  {
+   "kind": "voice",
+   "text": "想いと！それから！",
+   "start": 67.5,
+   "end": null,
+   "file": "ecbc967892ff2738.wav",
+   "gain_db": 8.71
+  },
+  {
+   "kind": "voice",
+   "text": "すてきなケーキー",
+   "start": 70.5,
+   "end": null,
+   "file": "2b0a2e5c0f90cb1c.wav",
+   "gain_db": 7.91
+  },
+  {
+   "kind": "voice",
+   "text": "スポンジ焼けましたー",
+   "start": 77.5,
+   "end": null,
+   "file": "92691c33db90105f.wav",
+   "gain_db": 7.13
+  },
+  {
+   "kind": "voice",
+   "text": "しっかりまぜましょ！生クリーム、砂糖に夢",
+   "start": 80.5,
+   "end": null,
+   "file": "56ee1f882768848e.wav",
+   "gain_db": 8.17
+  },
+  {
+   "kind": "voice",
+   "text": "ぐっぐるぐるる",
+   "start": 88.5,
+   "end": null,
+   "file": "dbb93f02971acb88.wav",
+   "gain_db": 6.28
+  },
+  {
+   "kind": "voice",
+   "text": "パレットナイフで、おしゃれにお化粧",
+   "start": 91.5,
+   "end": null,
+   "file": "f8baed827ca6f486.wav",
+   "gain_db": 8.53
+  },
+  {
+   "kind": "voice",
+   "text": "可愛さ一緒にあなたに届けたい",
+   "start": 96.5,
+   "end": null,
+   "file": "b1ca5ed96b031b83.wav",
+   "gain_db": 7.87
+  },
+  {
+   "kind": "voice",
+   "text": "ぐっぐるぐるる",
+   "start": 100.5,
+   "end": null,
+   "file": "dbb93f02971acb88.wav",
+   "gain_db": 6.28
+  },
+  {
+   "kind": "voice",
+   "text": "ホイップダンスで、素敵にデコレート！",
+   "start": 103.5,
+   "end": null,
+   "file": "35c25fb7ceac9d5f.wav",
+   "gain_db": 8.92
+  },
+  {
+   "kind": "voice",
+   "text": "可愛くできたら",
+   "start": 109.5,
+   "end": null,
+   "file": "5cb9294ed2744a46.wav",
+   "gain_db": 7.71
+  },
+  {
+   "kind": "voice",
+   "text": "最後の仕上げ、しましょう",
+   "start": 113.5,
+   "end": null,
+   "file": "d98f65e1db0ac3bd.wav",
+   "gain_db": 7.25
+  },
+  {
+   "kind": "voice",
+   "text": "あなたに届けたい、たくさんのスウィーティー",
+   "start": 117.5,
+   "end": null,
+   "file": "df9d2eacace6bf01.wav",
+   "gain_db": 9.23
+  },
+  {
+   "kind": "voice",
+   "text": "たくさんみせてよ、すてきなスマイル",
+   "start": 123.5,
+   "end": null,
+   "file": "f89d6eebe2906f79.wav",
+   "gain_db": 9.04
+  },
+  {
+   "kind": "voice",
+   "text": "あなたに伝えたい、このたくさんの！",
+   "start": 127.5,
+   "end": null,
+   "file": "72c456124a00825b.wav",
+   "gain_db": 8.4
+  },
+  {
+   "kind": "voice",
+   "text": "想いと！それから！",
+   "start": 131.5,
+   "end": null,
+   "file": "ecbc967892ff2738.wav",
+   "gain_db": 8.71
+  },
+  {
+   "kind": "voice",
+   "text": "すてきなケーキー",
+   "start": 134.5,
+   "end": null,
+   "file": "2b0a2e5c0f90cb1c.wav",
+   "gain_db": 7.91
+  },
+  {
+   "kind": "voice",
+   "text": "可愛いいちごを、ケーキの上に",
+   "start": 138.5,
+   "end": null,
+   "file": "5d2d21b6055b8a7a.wav",
+   "gain_db": 8.05
+  },
+  {
+   "kind": "voice",
+   "text": "あなたに、あげたい、だいじなストロベリー",
+   "start": 142.5,
+   "end": null,
+   "file": "a3e1efb2ba8be544.wav",
+   "gain_db": 8.46
+  },
+  {
+   "kind": "voice",
+   "text": "美味しいお茶とすてきな時間",
+   "start": 146.5,
+   "end": null,
+   "file": "e05f681d4d9a2ae9.wav",
+   "gain_db": 8.89
+  },
+  {
+   "kind": "voice",
+   "text": "楽しみだったの、だから、だから",
+   "start": 152.5,
+   "end": null,
+   "file": "1698c88f6ead2c2c.wav",
+   "gain_db": 8.83
+  },
+  {
+   "kind": "voice",
+   "text": "さぁ、お茶会を始めましょう",
+   "start": 157.5,
+   "end": null,
+   "file": "81b74bf718fa054d.wav",
+   "gain_db": 8.77
+  }
+ ]
+}

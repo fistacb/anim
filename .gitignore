@@ -42,3 +42,6 @@ __pycache__/
 
 # --- PC ごとの設定（見本の anim.config.example.json だけ入れる） ---
 /anim.config.json
+
+# --- 入力（runs から写したもの。大きいメディアの除外より優先して入れる） ---
+!/inputs/**

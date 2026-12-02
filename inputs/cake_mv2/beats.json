@@ -1,0 +1,1129 @@
+{
+ "clips": [
+  {
+   "sentences": [
+    {
+     "text": "A person walks forward.",
+     "sec": 4.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 2.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person holds out a teacup forward with the left hand.",
+     "sec": 3.5,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person spins around once in place.",
+     "sec": 3.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person spreads both arms wide open.",
+     "sec": 4.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person runs forward.",
+     "sec": 3.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stirs a bowl with both hands.",
+     "sec": 6.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person moves both hands in circles in front of the chest.",
+     "sec": 3.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "high"
+    },
+    {
+     "text": "A person shakes both hands in small quick motions.",
+     "sec": 5.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person nods their head up and down twice.",
+     "sec": 4.0,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person moves both hands in circles in front of the chest.",
+     "sec": 3.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "high"
+    },
+    {
+     "text": "A person pours something into a bowl from above with the left hand.",
+     "sec": 4.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person slowly stirs with both hands.",
+     "sec": 4.0,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person walks forward with light steps while carrying a tray with both hands.",
+     "sec": 5.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person dances happily.",
+     "sec": 6.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person presses both hands against the cheeks.",
+     "sec": 4.0,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person spreads both arms wide open.",
+     "sec": 4.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person thrusts both hands forward.",
+     "sec": 3.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person leaps high into the air and lands on both feet.",
+     "sec": 3.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "low"
+    },
+    {
+     "text": "A person turns around.",
+     "sec": 3.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person raises the left hand and cheers happily.",
+     "sec": 3.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stirs a bowl with both hands.",
+     "sec": 5.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 3.0,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "state": "glow"
+    },
+    {
+     "text": "A person spins around in place.",
+     "sec": 3.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person slowly sweeps the left hand from side to side.",
+     "sec": 5.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person nods their head up and down twice.",
+     "sec": 4.0,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person spins around in place.",
+     "sec": 3.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person walks in a circle with light bouncy steps.",
+     "sec": 6.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person nods their head up and down twice.",
+     "sec": 4.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person brings both hands together in front of the chest.",
+     "sec": 4.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person dances happily.",
+     "sec": 6.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person raises the left hand high above the head and waves it widely from side to side.",
+     "sec": 4.0,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person spreads both arms wide open.",
+     "sec": 4.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person raises the left hand high above the head.",
+     "sec": 3.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person leaps high into the air and lands on both feet.",
+     "sec": 3.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "low"
+    },
+    {
+     "text": "A person gently places something forward with both hands.",
+     "sec": 4.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person nods their head up and down twice.",
+     "sec": 4.0,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person walks forward.",
+     "sec": 4.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 2.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person sways gently from side to side.",
+     "sec": 5.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person holds out a teacup forward with the left hand.",
+     "sec": 3.5,
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person bows.",
+     "sec": 3.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye"
+    }
+   ]
+  }
+ ],
+ "scenery": {
+  "light": "day",
+  "grade": "warm",
+  "air": "clear",
+  "change": [
+   {
+    "sentence": 6,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "warm",
+    "air": "clear"
+   },
+   {
+    "sentence": 11,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "warm",
+    "air": "clear"
+   },
+   {
+    "sentence": 14,
+    "at": "start",
+    "sec": 0.0,
+    "light": "dramatic",
+    "grade": "warm",
+    "air": "clear"
+   },
+   {
+    "sentence": 19,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "warm",
+    "air": "clear"
+   },
+   {
+    "sentence": 21,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "warm",
+    "air": "clear"
+   },
+   {
+    "sentence": 22,
+    "at": "start",
+    "sec": 3.0,
+    "air": "mist"
+   },
+   {
+    "sentence": 27,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "warm",
+    "air": "clear"
+   },
+   {
+    "sentence": 30,
+    "at": "start",
+    "sec": 0.0,
+    "light": "dramatic",
+    "grade": "warm",
+    "air": "clear"
+   },
+   {
+    "sentence": 35,
+    "at": "start",
+    "sec": 0.0,
+    "light": "dusk",
+    "grade": "warm",
+    "air": "clear"
+   }
+  ]
+ },
+ "edit": [
+  {
+   "kind": "fade_in",
+   "sentence": 0,
+   "at": "start",
+   "sec": 1.0
+  },
+  {
+   "kind": "slow",
+   "sentence": 18,
+   "at": 1,
+   "to_sentence": 18,
+   "to_at": 2
+  },
+  {
+   "kind": "slow",
+   "sentence": 34,
+   "at": 1,
+   "to_sentence": 34,
+   "to_at": 2
+  },
+  {
+   "kind": "fade_out",
+   "sentence": 41,
+   "at": "end",
+   "sec": 1.0
+  }
+ ],
+ "effects": [
+  {
+   "kind": "sparkle",
+   "sentence": 8,
+   "at": "start"
+  },
+  {
+   "kind": "flash",
+   "sentence": 13,
+   "at": "end"
+  },
+  {
+   "kind": "sparkle",
+   "sentence": 17,
+   "at": 1
+  },
+  {
+   "kind": "sparkle",
+   "sentence": 18,
+   "at": "start"
+  },
+  {
+   "kind": "sparkle",
+   "sentence": 34,
+   "at": "start"
+  }
+ ],
+ "text": [
+  {
+   "kind": "lyric",
+   "text": "可愛いいちごをどうぞ",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 2,
+   "at": "start",
+   "sec": 3.5
+  },
+  {
+   "kind": "lyric",
+   "text": "それから美味しいお茶も。",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 3,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "さぁ、お茶会を始めましょう",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 4,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "しっかりまぜましょ、グラニュー糖と卵と愛",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 6,
+   "at": "start",
+   "sec": 6.0
+  },
+  {
+   "kind": "lyric",
+   "text": "ぐっぐるぐるる",
+   "font": "mochiy",
+   "pos": "right",
+   "motion": "spin",
+   "look": "candy",
+   "sentence": 7,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "ふるった、小麦粉、笑顔に元気も！",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 8,
+   "at": "start",
+   "sec": 5.0
+  },
+  {
+   "kind": "lyric",
+   "text": "あなたに届けたい",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 9,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "ぐっぐるぐるる",
+   "font": "mochiy",
+   "pos": "right",
+   "motion": "spin",
+   "look": "candy",
+   "sentence": 10,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "新鮮ミルクに、溶かしたバター！",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 11,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "ふわっと混ぜたら",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 12,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "型に入れてオーブンへー",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 13,
+   "at": "start",
+   "sec": 5.0
+  },
+  {
+   "kind": "lyric",
+   "text": "あなたに届けたい、たくさんのスウィーティー",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 14,
+   "at": "start",
+   "sec": 6.0
+  },
+  {
+   "kind": "lyric",
+   "text": "たくさんみせてよ、すてきなスマイル",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 15,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "あなたに伝えたい、このたくさんの！",
+   "font": "mochiy",
+   "motion": "zoom",
+   "look": "candy",
+   "sentence": 16,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "想いと！それから！",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 17,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "すてきなケーキー",
+   "font": "dela",
+   "motion": "zoom",
+   "look": "candy",
+   "sentence": 18,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "スポンジ焼けましたー",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 20,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "しっかりまぜましょ！生クリーム、砂糖に夢",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 21,
+   "at": "start",
+   "sec": 5.0
+  },
+  {
+   "kind": "lyric",
+   "text": "ぐっぐるぐるる",
+   "font": "mochiy",
+   "pos": "right",
+   "motion": "spin",
+   "look": "candy",
+   "sentence": 23,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "パレットナイフで、おしゃれにお化粧",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 24,
+   "at": "start",
+   "sec": 5.0
+  },
+  {
+   "kind": "lyric",
+   "text": "可愛さ一緒にあなたに届けたい",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 25,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "ぐっぐるぐるる",
+   "font": "mochiy",
+   "pos": "right",
+   "motion": "spin",
+   "look": "candy",
+   "sentence": 26,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "ホイップダンスで、素敵にデコレート！",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 27,
+   "at": "start",
+   "sec": 6.0
+  },
+  {
+   "kind": "lyric",
+   "text": "可愛くできたら",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 28,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "最後の仕上げ、しましょう",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 29,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "あなたに届けたい、たくさんのスウィーティー",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 30,
+   "at": "start",
+   "sec": 6.0
+  },
+  {
+   "kind": "lyric",
+   "text": "たくさんみせてよ、すてきなスマイル",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 31,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "あなたに伝えたい、このたくさんの！",
+   "font": "mochiy",
+   "motion": "zoom",
+   "look": "candy",
+   "sentence": 32,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "想いと！それから！",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 33,
+   "at": "start",
+   "sec": 3.0
+  },
+  {
+   "kind": "lyric",
+   "text": "すてきなケーキー",
+   "font": "dela",
+   "motion": "zoom",
+   "look": "candy",
+   "sentence": 34,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "可愛いいちごを、ケーキの上に",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 35,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "あなたに、あげたい、だいじなストロベリー",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 36,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "美味しいお茶とすてきな時間",
+   "font": "mochiy",
+   "motion": "pop",
+   "look": "candy",
+   "sentence": 37,
+   "at": "start",
+   "sec": 4.0
+  },
+  {
+   "kind": "lyric",
+   "text": "楽しみだったの、だから、だから",
+   "font": "mochiy",
+   "motion": "rise",
+   "look": "sunset",
+   "sentence": 39,
+   "at": "start",
+   "sec": 5.0
+  },
+  {
+   "kind": "lyric",
+   "text": "さぁ、お茶会を始めましょう",
+   "font": "mochiy",
+   "motion": "rise",
+   "look": "sunset",
+   "sentence": 40,
+   "at": "start",
+   "sec": 3.5
+  }
+ ],
+ "stage": {
+  "sets": [
+   {
+    "sentence": 0,
+    "set": "field"
+   },
+   {
+    "sentence": 6,
+    "set": "empty"
+   },
+   {
+    "sentence": 11,
+    "set": "empty"
+   },
+   {
+    "sentence": 14,
+    "set": "empty"
+   },
+   {
+    "sentence": 19,
+    "set": "empty"
+   },
+   {
+    "sentence": 21,
+    "set": "empty"
+   },
+   {
+    "sentence": 27,
+    "set": "empty"
+   },
+   {
+    "sentence": 30,
+    "set": "empty"
+   },
+   {
+    "sentence": 35,
+    "set": "field"
+   }
+  ],
+  "props": []
+ },
+ "sound": {
+  "bgm": [
+   {
+    "sentence": 0,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 6,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 11,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 14,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 19,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 21,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 27,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 30,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 35,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   }
+  ],
+  "se": [
+   {
+    "kind": "kira",
+    "sentence": 19,
+    "at": "end"
+   }
+  ],
+  "auto": true
+ },
+ "speech": [
+  {
+   "text": "可愛いいちごをどうぞ",
+   "kana": "かわいいいちごをどうぞ",
+   "sentence": 2,
+   "at": "start"
+  },
+  {
+   "text": "それから美味しいお茶も。",
+   "kana": "それからおいしいおちゃも。",
+   "sentence": 3,
+   "at": "start"
+  },
+  {
+   "text": "さぁ、お茶会を始めましょう",
+   "kana": "さぁ、おちゃかいをはじめましょう",
+   "sentence": 4,
+   "at": "start"
+  },
+  {
+   "text": "しっかりまぜましょ、グラニュー糖と卵と愛",
+   "kana": "しっかりまぜましょ、ぐらにゅーとうとたまごとあい",
+   "sentence": 6,
+   "at": "start"
+  },
+  {
+   "text": "ぐっぐるぐるる",
+   "kana": "ぐっぐるぐるる",
+   "sentence": 7,
+   "at": "start"
+  },
+  {
+   "text": "ふるった、小麦粉、笑顔に元気も！",
+   "kana": "ふるった、こむぎこ、えがおにげんきも。",
+   "sentence": 8,
+   "at": "start"
+  },
+  {
+   "text": "あなたに届けたい",
+   "kana": "あなたにとどけたい",
+   "sentence": 9,
+   "at": "start"
+  },
+  {
+   "text": "ぐっぐるぐるる",
+   "kana": "ぐっぐるぐるる",
+   "sentence": 10,
+   "at": "start"
+  },
+  {
+   "text": "新鮮ミルクに、溶かしたバター！",
+   "kana": "しんせんみるくに、とかしたばたー。",
+   "sentence": 11,
+   "at": "start"
+  },
+  {
+   "text": "ふわっと混ぜたら",
+   "kana": "ふわっとまぜたら",
+   "sentence": 12,
+   "at": "start"
+  },
+  {
+   "text": "型に入れてオーブンへー",
+   "kana": "かたにいれておーぶんへー",
+   "sentence": 13,
+   "at": "start"
+  },
+  {
+   "text": "あなたに届けたい、たくさんのスウィーティー",
+   "kana": "あなたにとどけたい、たくさんのすうぃーてぃー",
+   "sentence": 14,
+   "at": "start"
+  },
+  {
+   "text": "たくさんみせてよ、すてきなスマイル",
+   "kana": "たくさんみせてよ、すてきなすまいる",
+   "sentence": 15,
+   "at": "start"
+  },
+  {
+   "text": "あなたに伝えたい、このたくさんの！",
+   "kana": "あなたにつたえたい、このたくさんの。",
+   "sentence": 16,
+   "at": "start"
+  },
+  {
+   "text": "想いと！それから！",
+   "kana": "おもいと。それから。",
+   "sentence": 17,
+   "at": "start"
+  },
+  {
+   "text": "すてきなケーキー",
+   "kana": "すてきなけーきー",
+   "sentence": 18,
+   "at": "start"
+  },
+  {
+   "text": "スポンジ焼けましたー",
+   "kana": "すぽんじやけましたー",
+   "sentence": 20,
+   "at": "start"
+  },
+  {
+   "text": "しっかりまぜましょ！生クリーム、砂糖に夢",
+   "kana": "しっかりまぜましょ。なまくりーむ、さとうにゆめ",
+   "sentence": 21,
+   "at": "start"
+  },
+  {
+   "text": "ぐっぐるぐるる",
+   "kana": "ぐっぐるぐるる",
+   "sentence": 23,
+   "at": "start"
+  },
+  {
+   "text": "パレットナイフで、おしゃれにお化粧",
+   "kana": "ぱれっとないふで、おしゃれにおけしょう",
+   "sentence": 24,
+   "at": "start"
+  },
+  {
+   "text": "可愛さ一緒にあなたに届けたい",
+   "kana": "かわいさいっしょにあなたにとどけたい",
+   "sentence": 25,
+   "at": "start"
+  },
+  {
+   "text": "ぐっぐるぐるる",
+   "kana": "ぐっぐるぐるる",
+   "sentence": 26,
+   "at": "start"
+  },
+  {
+   "text": "ホイップダンスで、素敵にデコレート！",
+   "kana": "ほいっぷだんすで、すてきにでこれーと。",
+   "sentence": 27,
+   "at": "start"
+  },
+  {
+   "text": "可愛くできたら",
+   "kana": "かわいくできたら",
+   "sentence": 28,
+   "at": "start"
+  },
+  {
+   "text": "最後の仕上げ、しましょう",
+   "kana": "さいごのしあげ、しましょう",
+   "sentence": 29,
+   "at": "start"
+  },
+  {
+   "text": "あなたに届けたい、たくさんのスウィーティー",
+   "kana": "あなたにとどけたい、たくさんのすうぃーてぃー",
+   "sentence": 30,
+   "at": "start"
+  },
+  {
+   "text": "たくさんみせてよ、すてきなスマイル",
+   "kana": "たくさんみせてよ、すてきなすまいる",
+   "sentence": 31,
+   "at": "start"
+  },
+  {
+   "text": "あなたに伝えたい、このたくさんの！",
+   "kana": "あなたにつたえたい、このたくさんの。",
+   "sentence": 32,
+   "at": "start"
+  },
+  {
+   "text": "想いと！それから！",
+   "kana": "おもいと。それから。",
+   "sentence": 33,
+   "at": "start"
+  },
+  {
+   "text": "すてきなケーキー",
+   "kana": "すてきなけーきー",
+   "sentence": 34,
+   "at": "start"
+  },
+  {
+   "text": "可愛いいちごを、ケーキの上に",
+   "kana": "かわいいいちごを、けーきのうえに",
+   "sentence": 35,
+   "at": "start"
+  },
+  {
+   "text": "あなたに、あげたい、だいじなストロベリー",
+   "kana": "あなたに、あげたい、だいじなすとろべりー",
+   "sentence": 36,
+   "at": "start"
+  },
+  {
+   "text": "美味しいお茶とすてきな時間",
+   "kana": "おいしいおちゃとすてきなじかん",
+   "sentence": 37,
+   "at": "start"
+  },
+  {
+   "text": "楽しみだったの、だから、だから",
+   "kana": "たのしみだったの、だから、だから",
+   "sentence": 39,
+   "at": "start"
+  },
+  {
+   "text": "さぁ、お茶会を始めましょう",
+   "kana": "さぁ、おちゃかいをはじめましょう",
+   "sentence": 40,
+   "at": "start"
+  }
+ ],
+ "style": "anime",
+ "new_sentences": [
+  "A person brings both hands together in front of the chest.",
+  "A person gently places something forward with both hands.",
+  "A person raises the left hand high above the head.",
+  "A person slowly sweeps the left hand from side to side.",
+  "A person sways gently from side to side.",
+  "A person walks in a circle with light bouncy steps."
+ ],
+ "problems": []
+}

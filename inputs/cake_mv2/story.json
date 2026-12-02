@@ -1,0 +1,2330 @@
+{
+ "title": "いちごのお茶会",
+ "character": {
+  "item_hand": "right",
+  "notes": "顔なし版（目と口の形は付けていない）。スカートは腰の骨に固定で、揺れない。寸法は rig の単位（身長 約 44、足の裏 Z=3）",
+  "gesture_hand": "left",
+  "avoid": [
+   "raising the right arm above the head"
+  ],
+  "items": [
+   "teacup"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "summary": "草原でいちごが歩いてきて、お茶会に招待して走り去る",
+   "stage": {
+    "set": "field",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [
+    {
+     "kind": "fade_in",
+     "at": {
+      "beat": "s1b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 1
+    }
+   ],
+   "effects": [],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "可愛いいちごをどうぞ",
+     "at": {
+      "beat": "s1b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3.5,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "それから美味しいお茶も。",
+     "at": {
+      "beat": "s1b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "さぁ、お茶会を始めましょう",
+     "at": {
+      "beat": "s1b4",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "可愛いいちごをどうぞ",
+     "kana": "かわいいいちごをどうぞ",
+     "at": {
+      "beat": "s1b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "それから美味しいお茶も。",
+     "kana": "それからおいしいおちゃも。",
+     "at": {
+      "beat": "s1b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "さぁ、お茶会を始めましょう",
+     "kana": "さぁ、おちゃかいをはじめましょう",
+     "at": {
+      "beat": "s1b4",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s1b1",
+     "source": "全身で、いちごが歩いてきて立ち止まる。",
+     "intent": "いちごが正面に向かって歩いてきて、止まって立つ。",
+     "must_read_as": [
+      "前へ歩いている",
+      "最後は止まって立っている"
+     ],
+     "emotion": "happy",
+     "gaze": "forward",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks forward.",
+       "sec": 4
+      },
+      {
+       "text": "A person stands still.",
+       "sec": 2
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel",
+       "on": 0
+      },
+      {
+       "kind": "still",
+       "on": 1
+      }
+     ]
+    },
+    {
+     "id": "s1b2",
+     "source": "寄りで、右手のカップを前に差し出す。いちごが「可愛いいちごをどうぞ」としゃべる。",
+     "intent": "右手のティーカップを前に差し出して、客をもてなす。上半身は立ったまま。",
+     "must_read_as": [
+      "右手が前に出てカップを差し出している",
+      "お辞儀をしていない"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person holds out a teacup forward with the left hand.",
+       "sec": 3.5,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s1b3",
+     "source": "腰から上で、その場でくるりと回る。いちごが「それから美味しいお茶も。」としゃべる。",
+     "intent": "その場で一回転してかわいくアピールする。歩いて移動はしない。",
+     "must_read_as": [
+      "同じ場所で体が回っている",
+      "歩き去っていない"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spins around once in place.",
+       "sec": 3,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      },
+      {
+       "kind": "tmr",
+       "text": "A person spins around in place.",
+       "vs": [
+        "A person walks forward."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1b4",
+     "source": "全身を引きで、両手を大きく広げる。いちごが「さぁ、お茶会を始めましょう」としゃべる。",
+     "intent": "両腕を横に大きく広げて、お茶会の始まりを歓迎する。腕は頭より上に上げない。",
+     "must_read_as": [
+      "両腕が左右に大きく開いている",
+      "全身が画面に入っている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spreads both arms wide open.",
+       "sec": 4,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s1b5",
+     "source": "全身で、走っていく。",
+     "intent": "元気に前へ走っていく。",
+     "must_read_as": [
+      "前へ走っている",
+      "足が速く動いている"
+     ],
+     "emotion": "excited",
+     "gaze": "forward",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person runs forward.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "summary": "何もない場所で、歌いながらお菓子の生地を混ぜる",
+   "stage": {
+    "set": "empty",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [],
+   "effects": [
+    {
+     "kind": "sparkle",
+     "at": {
+      "beat": "s2b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "しっかりまぜましょ、グラニュー糖と卵と愛",
+     "at": {
+      "beat": "s2b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 6,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s2b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "spin",
+     "look": "candy",
+     "pos": "right"
+    },
+    {
+     "kind": "lyric",
+     "text": "ふるった、小麦粉、笑顔に元気も！",
+     "at": {
+      "beat": "s2b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 5,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "あなたに届けたい",
+     "at": {
+      "beat": "s2b4",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s2b5",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "spin",
+     "look": "candy",
+     "pos": "right"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "しっかりまぜましょ、グラニュー糖と卵と愛",
+     "kana": "しっかりまぜましょ、ぐらにゅーとうとたまごとあい",
+     "at": {
+      "beat": "s2b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "ぐっぐるぐるる",
+     "kana": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s2b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "ふるった、小麦粉、笑顔に元気も！",
+     "kana": "ふるった、こむぎこ、えがおにげんきも。",
+     "at": {
+      "beat": "s2b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "あなたに届けたい",
+     "kana": "あなたにとどけたい",
+     "at": {
+      "beat": "s2b4",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "ぐっぐるぐるる",
+     "kana": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s2b5",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s2b1",
+     "source": "腰から上で、両手でボウルの中をかき混ぜる。いちごが「しっかりまぜましょ、グラニュー糖と卵と愛」としゃべる。",
+     "intent": "両手でボウルの中身を、リズムよくかき混ぜる。",
+     "must_read_as": [
+      "両手が体の前で円を描くように動いている",
+      "上半身は立ったまま"
+     ],
+     "emotion": "happy",
+     "gaze": "down",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stirs a bowl with both hands.",
+       "sec": 6,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s2b2",
+     "source": "俯瞰で、両手を胸の前でぐるぐる回す。いちごが「ぐっぐるぐるる」としゃべる。",
+     "intent": "両手を胸の前でぐるぐると回す。上からのカメラで見せる。",
+     "must_read_as": [
+      "両手が胸の前で回っている",
+      "上から見下ろす画面になっている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "high",
+     "sentences": [
+      {
+       "text": "A person moves both hands in circles in front of the chest.",
+       "sec": 3,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s2b3",
+     "source": "腰から上で、両手を小刻みに揺らす。いちごの周りに光の粒が舞う。いちごが「ふるった、小麦粉、笑顔に元気も！」としゃべる。",
+     "intent": "両手を小刻みに揺らして粉をふるう。まわりに光の粒が舞う。",
+     "must_read_as": [
+      "両手が小さく速く揺れている",
+      "まわりに光の粒が舞っている"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person shakes both hands in small quick motions.",
+       "sec": 5,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s2b4",
+     "source": "寄りで、うなずく。いちごが「あなたに届けたい」としゃべる。",
+     "intent": "軽く2回うなずく。お辞儀ではない。",
+     "must_read_as": [
+      "頭だけが縦に動いている",
+      "胴は倒れていない"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person nods their head up and down twice.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "nod"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s2b5",
+     "source": "俯瞰で、両手を胸の前でぐるぐる回す。いちごが「ぐっぐるぐるる」としゃべる。",
+     "intent": "もう一度、両手を胸の前でぐるぐる回す。上からのカメラ。",
+     "must_read_as": [
+      "両手が胸の前で回っている",
+      "上から見下ろす画面になっている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "high",
+     "sentences": [
+      {
+       "text": "A person moves both hands in circles in front of the chest.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "summary": "ミルクとバターを加えて混ぜ、型を持ってオーブンへ向かう",
+   "stage": {
+    "set": "empty",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [],
+   "effects": [
+    {
+     "kind": "flash",
+     "at": {
+      "beat": "s3b3",
+      "sentence": 0,
+      "at": "end"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "新鮮ミルクに、溶かしたバター！",
+     "at": {
+      "beat": "s3b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "ふわっと混ぜたら",
+     "at": {
+      "beat": "s3b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "型に入れてオーブンへー",
+     "at": {
+      "beat": "s3b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 5,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "新鮮ミルクに、溶かしたバター！",
+     "kana": "しんせんみるくに、とかしたばたー。",
+     "at": {
+      "beat": "s3b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "ふわっと混ぜたら",
+     "kana": "ふわっとまぜたら",
+     "at": {
+      "beat": "s3b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "型に入れてオーブンへー",
+     "kana": "かたにいれておーぶんへー",
+     "at": {
+      "beat": "s3b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s3b1",
+     "source": "腰から上で、片手で上から注ぐ。いちごが「新鮮ミルクに、溶かしたバター！」としゃべる。",
+     "intent": "左手を上から下へ傾けて、ミルクやバターを注ぐ。",
+     "must_read_as": [
+      "片手が上から下へ傾いて注いでいる",
+      "上半身は立ったまま"
+     ],
+     "emotion": "happy",
+     "gaze": "down",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person pours something into a bowl from above with the left hand.",
+       "sec": 4,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s3b2",
+     "source": "寄りで、両手でゆっくりかき混ぜる。いちごが「ふわっと混ぜたら」としゃべる。",
+     "intent": "両手でゆっくり、やさしくかき混ぜる。",
+     "must_read_as": [
+      "両手がゆっくり円を描いている",
+      "動きが穏やか"
+     ],
+     "emotion": "calm",
+     "gaze": "down",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person slowly stirs with both hands.",
+       "sec": 4,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s3b3",
+     "source": "全身で、両手で持ち上げて軽いステップで歩く。いちごが「型に入れてオーブンへー」としゃべる。歩き終わりで白フラッシュ。",
+     "intent": "型を両手で持ち上げ、軽いステップで前へ歩く。歩き終わりで画面が白く光る。",
+     "must_read_as": [
+      "前へ歩いている",
+      "両手を前で持ち上げている",
+      "足取りが軽い"
+     ],
+     "emotion": "happy",
+     "gaze": "forward",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks forward with light steps while carrying a tray with both hands.",
+       "sec": 5,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "summary": "スウィーティー・ダンス。踊って、ほほえみ、両腕を広げ、高く跳ぶ",
+   "stage": {
+    "set": "empty",
+    "props": []
+   },
+   "scenery": {
+    "light": "dramatic",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [
+    {
+     "kind": "slow",
+     "at": {
+      "beat": "s4b5",
+      "sentence": 0,
+      "at": 1
+     },
+     "to": {
+      "beat": "s4b5",
+      "sentence": 0,
+      "at": 2
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkle",
+     "at": {
+      "beat": "s4b4",
+      "sentence": 0,
+      "at": 1
+     }
+    },
+    {
+     "kind": "sparkle",
+     "at": {
+      "beat": "s4b5",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "あなたに届けたい、たくさんのスウィーティー",
+     "at": {
+      "beat": "s4b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 6,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "たくさんみせてよ、すてきなスマイル",
+     "at": {
+      "beat": "s4b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "あなたに伝えたい、このたくさんの！",
+     "at": {
+      "beat": "s4b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "zoom",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "想いと！それから！",
+     "at": {
+      "beat": "s4b4",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "すてきなケーキー",
+     "at": {
+      "beat": "s4b5",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "dela",
+     "motion": "zoom",
+     "look": "candy"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "あなたに届けたい、たくさんのスウィーティー",
+     "kana": "あなたにとどけたい、たくさんのすうぃーてぃー",
+     "at": {
+      "beat": "s4b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "たくさんみせてよ、すてきなスマイル",
+     "kana": "たくさんみせてよ、すてきなすまいる",
+     "at": {
+      "beat": "s4b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "あなたに伝えたい、このたくさんの！",
+     "kana": "あなたにつたえたい、このたくさんの。",
+     "at": {
+      "beat": "s4b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "想いと！それから！",
+     "kana": "おもいと。それから。",
+     "at": {
+      "beat": "s4b4",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "すてきなケーキー",
+     "kana": "すてきなけーきー",
+     "at": {
+      "beat": "s4b5",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s4b1",
+     "source": "全身で、リズムに合わせて左右にステップを踏んで踊る。いちごが「あなたに届けたい、たくさんのスウィーティー」としゃべる。",
+     "intent": "リズムに乗って、楽しく踊る。全身が見える。",
+     "must_read_as": [
+      "全身で踊っている",
+      "足と体が左右に動いている"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person dances happily.",
+       "sec": 6
+      }
+     ],
+     "checks": [
+      {
+       "kind": "tmr",
+       "text": "A person dances happily.",
+       "vs": [
+        "A person stands still."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4b2",
+     "source": "寄りで、両手で頬をはさむ。いちごが「たくさんみせてよ、すてきなスマイル」としゃべる。",
+     "intent": "両手で頬をはさんで、かわいく笑う。",
+     "must_read_as": [
+      "両手が両頬に触れている",
+      "顔のアップになっている"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person presses both hands against the cheeks.",
+       "sec": 4,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s4b3",
+     "source": "全身を引きで、両腕を大きく広げる。いちごが「あなたに伝えたい、このたくさんの！」としゃべる。歌詞はドンと出す。",
+     "intent": "両腕を左右に大きく広げて想いを伝える。腕は頭より上に上げない。",
+     "must_read_as": [
+      "両腕が左右に大きく開いている",
+      "全身が画面に入っている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spreads both arms wide open.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s4b4",
+     "source": "腰から上で、両手を前に突き出す。指先から光の粒が舞う。いちごが「想いと！それから！」としゃべる。",
+     "intent": "両手を前へ突き出す。指先から光の粒が舞う。",
+     "must_read_as": [
+      "両手が前に突き出ている",
+      "指先のあたりに光の粒がある"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person thrusts both hands forward.",
+       "sec": 3,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s4b5",
+     "source": "全身を引きで、あおりで、高く跳んで着地する。跳びはじめに光の粒が舞う。頂点をスローで見せる。いちごが「すてきなケーキー」としゃべる。歌詞は極太の書体でドンと出す。",
+     "intent": "下からあおって、高く跳んで両足で着地する。跳びはじめに光の粒、頂点はスロー。",
+     "must_read_as": [
+      "両足が地面から離れている",
+      "着地している",
+      "下から見上げる画面になっている"
+     ],
+     "emotion": "excited",
+     "gaze": "up",
+     "state": "normal",
+     "shot": "wide",
+     "angle": "front",
+     "height": "low",
+     "sentences": [
+      {
+       "text": "A person leaps high into the air and lands on both feet.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "airborne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "summary": "振り向いてキラッ、スポンジが焼けて喜ぶ",
+   "stage": {
+    "set": "empty",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [],
+   "effects": [],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "スポンジ焼けましたー",
+     "at": {
+      "beat": "s5b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [
+     {
+      "kind": "kira",
+      "at": {
+       "beat": "s5b1",
+       "sentence": 0,
+       "at": "end"
+      }
+     }
+    ],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "スポンジ焼けましたー",
+     "kana": "すぽんじやけましたー",
+     "at": {
+      "beat": "s5b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s5b1",
+     "source": "腰から上で、振り向く。振り向いたところでキラッと音。",
+     "intent": "振り向いて、こちらを見る。振り向き終わりでキラッと鳴る。",
+     "must_read_as": [
+      "体が回ってこちらを向く",
+      "歩いて移動していない"
+     ],
+     "emotion": "surprised",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person turns around.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s5b2",
+     "source": "全身で、両手を上げて喜ぶ。いちごが「スポンジ焼けましたー」としゃべる。",
+     "intent": "うれしくて手を上げて喜ぶ。右手はカップを持ったまま、上げるのは左手だけ。",
+     "must_read_as": [
+      "左手が肩より上に上がっている",
+      "右腕は頭より上に上がっていない",
+      "全身で喜んでいる"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person raises the left hand and cheers happily.",
+       "sec": 3,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "hand_up_left"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "summary": "クリームを混ぜ、光をまとって回り、ケーキに塗る",
+   "stage": {
+    "set": "empty",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "warm",
+    "air": "clear",
+    "change": [
+     {
+      "at": {
+       "beat": "s6b2",
+       "sentence": 0,
+       "at": "start"
+      },
+      "sec": 3,
+      "air": "mist"
+     }
+    ]
+   },
+   "edit": [],
+   "effects": [],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "しっかりまぜましょ！生クリーム、砂糖に夢",
+     "at": {
+      "beat": "s6b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 5,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s6b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "spin",
+     "look": "candy",
+     "pos": "right"
+    },
+    {
+     "kind": "lyric",
+     "text": "パレットナイフで、おしゃれにお化粧",
+     "at": {
+      "beat": "s6b4",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 5,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "可愛さ一緒にあなたに届けたい",
+     "at": {
+      "beat": "s6b5",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s6b6",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "spin",
+     "look": "candy",
+     "pos": "right"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "しっかりまぜましょ！生クリーム、砂糖に夢",
+     "kana": "しっかりまぜましょ。なまくりーむ、さとうにゆめ",
+     "at": {
+      "beat": "s6b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "ぐっぐるぐるる",
+     "kana": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s6b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "パレットナイフで、おしゃれにお化粧",
+     "kana": "ぱれっとないふで、おしゃれにおけしょう",
+     "at": {
+      "beat": "s6b4",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "可愛さ一緒にあなたに届けたい",
+     "kana": "かわいさいっしょにあなたにとどけたい",
+     "at": {
+      "beat": "s6b5",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "ぐっぐるぐるる",
+     "kana": "ぐっぐるぐるる",
+     "at": {
+      "beat": "s6b6",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s6b1",
+     "source": "腰から上で、両手でボウルの中をかき混ぜる。いちごが「しっかりまぜましょ！生クリーム、砂糖に夢」としゃべる。",
+     "intent": "両手でボウルの中のクリームをかき混ぜる。",
+     "must_read_as": [
+      "両手が体の前で円を描くように動いている",
+      "上半身は立ったまま"
+     ],
+     "emotion": "happy",
+     "gaze": "down",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stirs a bowl with both hands.",
+       "sec": 5
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s6b2",
+     "source": "寄りで、目を閉じて立っている。体が内側から淡く光る。空気は薄いもや。",
+     "intent": "目を閉じて静かに立つ。体が内側から淡く光り、あたりに薄いもやがかかる。",
+     "must_read_as": [
+      "目を閉じて動かず立っている",
+      "体が内側から淡く光っている",
+      "薄いもやがかかっている"
+     ],
+     "emotion": "calm",
+     "gaze": "down",
+     "state": "glow",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s6b3",
+     "source": "全身で、その場でくるくる回る。いちごが「ぐっぐるぐるる」としゃべる。",
+     "intent": "その場で楽しくくるくる回る。移動はしない。",
+     "must_read_as": [
+      "同じ場所で体が回っている",
+      "全身が見えている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spins around in place.",
+       "sec": 3,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      },
+      {
+       "kind": "tmr",
+       "text": "A person spins around in place.",
+       "vs": [
+        "A person walks forward."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6b4",
+     "source": "腰から上で、片手を左右にゆっくり動かして塗る。いちごが「パレットナイフで、おしゃれにお化粧」としゃべる。",
+     "intent": "左手を左右にゆっくり動かして、クリームを塗る。",
+     "must_read_as": [
+      "片手が左右にゆっくり動いている",
+      "上半身は立ったまま"
+     ],
+     "emotion": "happy",
+     "gaze": "down",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person slowly sweeps the left hand from side to side.",
+       "sec": 5,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s6b5",
+     "source": "寄りで、うなずく。いちごが「可愛さ一緒にあなたに届けたい」としゃべる。",
+     "intent": "軽く2回うなずく。お辞儀ではない。",
+     "must_read_as": [
+      "頭だけが縦に動いている",
+      "胴は倒れていない"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person nods their head up and down twice.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "nod"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s6b6",
+     "source": "全身で、その場でくるくる回る。いちごが「ぐっぐるぐるる」としゃべる。",
+     "intent": "もう一度、その場でくるくる回る。",
+     "must_read_as": [
+      "同じ場所で体が回っている",
+      "全身が見えている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spins around in place.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      },
+      {
+       "kind": "tmr",
+       "text": "A person spins around in place.",
+       "vs": [
+        "A person walks forward."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "summary": "ホイップダンスでデコレートして、仕上げに入る",
+   "stage": {
+    "set": "empty",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [],
+   "effects": [],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "ホイップダンスで、素敵にデコレート！",
+     "at": {
+      "beat": "s7b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 6,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "可愛くできたら",
+     "at": {
+      "beat": "s7b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "最後の仕上げ、しましょう",
+     "at": {
+      "beat": "s7b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "ホイップダンスで、素敵にデコレート！",
+     "kana": "ほいっぷだんすで、すてきにでこれーと。",
+     "at": {
+      "beat": "s7b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "可愛くできたら",
+     "kana": "かわいくできたら",
+     "at": {
+      "beat": "s7b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "最後の仕上げ、しましょう",
+     "kana": "さいごのしあげ、しましょう",
+     "at": {
+      "beat": "s7b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s7b1",
+     "source": "全身で、軽快にステップを踏みながら歩いて回る。いちごが「ホイップダンスで、素敵にデコレート！」としゃべる。",
+     "intent": "軽いステップで弾むように、輪を描いて歩く。",
+     "must_read_as": [
+      "足取りが軽く弾んでいる",
+      "歩いて円を描くように動いている"
+     ],
+     "emotion": "happy",
+     "gaze": "around",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks in a circle with light bouncy steps.",
+       "sec": 6,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel"
+      }
+     ]
+    },
+    {
+     "id": "s7b2",
+     "source": "腰から上で、うなずく。いちごが「可愛くできたら」としゃべる。",
+     "intent": "満足そうに軽く2回うなずく。お辞儀ではない。",
+     "must_read_as": [
+      "頭だけが縦に動いている",
+      "胴は倒れていない"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person nods their head up and down twice.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "nod"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s7b3",
+     "source": "腰から上で、両手を胸の前に寄せる。いちごが「最後の仕上げ、しましょう」としゃべる。",
+     "intent": "両手を胸の前に寄せて、仕上げに気合を入れる。",
+     "must_read_as": [
+      "両手が胸の前に集まっている",
+      "上半身は立ったまま"
+     ],
+     "emotion": "proud",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person brings both hands together in front of the chest.",
+       "sec": 4,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "summary": "届けたい気持ち。大きく踊り、手を振り、高く跳ぶ",
+   "stage": {
+    "set": "empty",
+    "props": []
+   },
+   "scenery": {
+    "light": "dramatic",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [
+    {
+     "kind": "slow",
+     "at": {
+      "beat": "s8b5",
+      "sentence": 0,
+      "at": 1
+     },
+     "to": {
+      "beat": "s8b5",
+      "sentence": 0,
+      "at": 2
+     }
+    }
+   ],
+   "effects": [
+    {
+     "kind": "sparkle",
+     "at": {
+      "beat": "s8b5",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "あなたに届けたい、たくさんのスウィーティー",
+     "at": {
+      "beat": "s8b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 6,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "たくさんみせてよ、すてきなスマイル",
+     "at": {
+      "beat": "s8b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "あなたに伝えたい、このたくさんの！",
+     "at": {
+      "beat": "s8b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "zoom",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "想いと！それから！",
+     "at": {
+      "beat": "s8b4",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "すてきなケーキー",
+     "at": {
+      "beat": "s8b5",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "dela",
+     "motion": "zoom",
+     "look": "candy"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "あなたに届けたい、たくさんのスウィーティー",
+     "kana": "あなたにとどけたい、たくさんのすうぃーてぃー",
+     "at": {
+      "beat": "s8b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "たくさんみせてよ、すてきなスマイル",
+     "kana": "たくさんみせてよ、すてきなすまいる",
+     "at": {
+      "beat": "s8b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "あなたに伝えたい、このたくさんの！",
+     "kana": "あなたにつたえたい、このたくさんの。",
+     "at": {
+      "beat": "s8b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "想いと！それから！",
+     "kana": "おもいと。それから。",
+     "at": {
+      "beat": "s8b4",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "すてきなケーキー",
+     "kana": "すてきなけーきー",
+     "at": {
+      "beat": "s8b5",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s8b1",
+     "source": "全身で、大きく元気に左右にステップを踏んで踊る。いちごが「あなたに届けたい、たくさんのスウィーティー」としゃべる。",
+     "intent": "大きく元気に、リズムに乗って踊る。全身が見える。",
+     "must_read_as": [
+      "全身で大きく踊っている",
+      "足と体が左右に動いている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person dances happily.",
+       "sec": 6
+      }
+     ],
+     "checks": [
+      {
+       "kind": "tmr",
+       "text": "A person dances happily.",
+       "vs": [
+        "A person stands still."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s8b2",
+     "source": "寄りで、手を振る。いちごが「たくさんみせてよ、すてきなスマイル」としゃべる。",
+     "intent": "左手を大きく振って、こちらに呼びかける。",
+     "must_read_as": [
+      "左手が上がって左右に振れている",
+      "右腕は頭より上に上がっていない"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person raises the left hand high above the head and waves it widely from side to side.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "hand_up_left"
+      },
+      {
+       "kind": "wave_left"
+      }
+     ]
+    },
+    {
+     "id": "s8b3",
+     "source": "全身を引きで、両腕を大きく広げる。いちごが「あなたに伝えたい、このたくさんの！」としゃべる。歌詞はドンと出す。",
+     "intent": "両腕を左右に大きく広げて想いを伝える。腕は頭より上に上げない。",
+     "must_read_as": [
+      "両腕が左右に大きく開いている",
+      "全身が画面に入っている"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spreads both arms wide open.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s8b4",
+     "source": "腰から上で、右手を高く掲げる。いちごが「想いと！それから！」としゃべる。",
+     "intent": "手を高く掲げる。右腕は頭より上に上げないので、左手を高く掲げる。",
+     "must_read_as": [
+      "左手が頭より高く上がっている",
+      "右腕は頭より上に上がっていない"
+     ],
+     "emotion": "proud",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person raises the left hand high above the head.",
+       "sec": 3,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "hand_up_left"
+      }
+     ]
+    },
+    {
+     "id": "s8b5",
+     "source": "全身を引きで、あおりで、高く跳んで着地する。跳びはじめに光の粒が舞う。頂点をスローで見せる。いちごが「すてきなケーキー」としゃべる。歌詞は極太の書体でドンと出す。",
+     "intent": "下からあおって、高く跳んで両足で着地する。跳びはじめに光の粒、頂点はスロー。",
+     "must_read_as": [
+      "両足が地面から離れている",
+      "着地している",
+      "下から見上げる画面になっている"
+     ],
+     "emotion": "excited",
+     "gaze": "up",
+     "state": "normal",
+     "shot": "wide",
+     "angle": "front",
+     "height": "low",
+     "sentences": [
+      {
+       "text": "A person leaps high into the air and lands on both feet.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "airborne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "summary": "夕方の草原で、いちごをケーキにのせ、お茶会へ招いて会釈し暗転",
+   "stage": {
+    "set": "field",
+    "props": []
+   },
+   "scenery": {
+    "light": "dusk",
+    "grade": "warm",
+    "air": "clear",
+    "change": []
+   },
+   "edit": [
+    {
+     "kind": "fade_out",
+     "at": {
+      "beat": "s9b6",
+      "sentence": 0,
+      "at": "end"
+     },
+     "sec": 1
+    }
+   ],
+   "effects": [],
+   "text": [
+    {
+     "kind": "lyric",
+     "text": "可愛いいちごを、ケーキの上に",
+     "at": {
+      "beat": "s9b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "あなたに、あげたい、だいじなストロベリー",
+     "at": {
+      "beat": "s9b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "美味しいお茶とすてきな時間",
+     "at": {
+      "beat": "s9b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "motion": "pop",
+     "look": "candy"
+    },
+    {
+     "kind": "lyric",
+     "text": "楽しみだったの、だから、だから",
+     "at": {
+      "beat": "s9b4",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 5,
+     "font": "mochiy",
+     "motion": "rise",
+     "look": "sunset"
+    },
+    {
+     "kind": "lyric",
+     "text": "さぁ、お茶会を始めましょう",
+     "at": {
+      "beat": "s9b5",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3.5,
+     "font": "mochiy",
+     "motion": "rise",
+     "look": "sunset"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": [],
+    "auto": true,
+    "change": []
+   },
+   "speech": [
+    {
+     "text": "可愛いいちごを、ケーキの上に",
+     "kana": "かわいいいちごを、けーきのうえに",
+     "at": {
+      "beat": "s9b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "あなたに、あげたい、だいじなストロベリー",
+     "kana": "あなたに、あげたい、だいじなすとろべりー",
+     "at": {
+      "beat": "s9b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "美味しいお茶とすてきな時間",
+     "kana": "おいしいおちゃとすてきなじかん",
+     "at": {
+      "beat": "s9b3",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "楽しみだったの、だから、だから",
+     "kana": "たのしみだったの、だから、だから",
+     "at": {
+      "beat": "s9b4",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "text": "さぁ、お茶会を始めましょう",
+     "kana": "さぁ、おちゃかいをはじめましょう",
+     "at": {
+      "beat": "s9b5",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "beats": [
+    {
+     "id": "s9b1",
+     "source": "腰から上で、両手で前にそっと置く。いちごが「可愛いいちごを、ケーキの上に」としゃべる。",
+     "intent": "両手で、いちごをケーキの上へそっと前に置く。",
+     "must_read_as": [
+      "両手が前に出てそっと置く動きをしている",
+      "動きがやさしい"
+     ],
+     "emotion": "calm",
+     "gaze": "down",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person gently places something forward with both hands.",
+       "sec": 4,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s9b2",
+     "source": "寄りで、うなずく。いちごが「あなたに、あげたい、だいじなストロベリー」としゃべる。",
+     "intent": "やさしく2回うなずく。お辞儀ではない。",
+     "must_read_as": [
+      "頭だけが縦に動いている",
+      "胴は倒れていない"
+     ],
+     "emotion": "calm",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person nods their head up and down twice.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "nod"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s9b3",
+     "source": "全身で、歩いてきて立ち止まる。いちごが「美味しいお茶とすてきな時間」としゃべる。",
+     "intent": "正面へ歩いてきて、止まって立つ。",
+     "must_read_as": [
+      "前へ歩いている",
+      "最後は止まって立っている"
+     ],
+     "emotion": "happy",
+     "gaze": "forward",
+     "state": "normal",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks forward.",
+       "sec": 4
+      },
+      {
+       "text": "A person stands still.",
+       "sec": 2
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel",
+       "on": 0
+      },
+      {
+       "kind": "still",
+       "on": 1
+      }
+     ]
+    },
+    {
+     "id": "s9b4",
+     "source": "腰から上で、体を少し左右に揺らす。いちごが「楽しみだったの、だから、だから」としゃべる。歌詞は浮かぶように、夕焼けの見た目で出す。",
+     "intent": "うれしくて、体を少しだけ左右にゆらゆら揺らす。歩かない。",
+     "must_read_as": [
+      "上半身が左右に小さく揺れている",
+      "同じ場所に立っている"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person sways gently from side to side.",
+       "sec": 5,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s9b5",
+     "source": "寄りで、右手のカップを前に差し出す。いちごが「さぁ、お茶会を始めましょう」としゃべる。歌詞は浮かぶように、夕焼けの見た目で出す。",
+     "intent": "右手のティーカップを前に差し出して、お茶会に招く。上半身は立ったまま。",
+     "must_read_as": [
+      "右手が前に出てカップを差し出している",
+      "お辞儀をしていない"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "closeup",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person holds out a teacup forward with the left hand.",
+       "sec": 3.5
+      }
+     ],
+     "checks": [
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s9b6",
+     "source": "引きで、軽く会釈をする。そのまま暗転。",
+     "intent": "全身で軽く会釈をして、そのまま暗転して終わる。深いお辞儀ではない。",
+     "must_read_as": [
+      "上半身が軽く前に倒れている",
+      "深く曲げていない",
+      "全身が画面に入っている"
+     ],
+     "emotion": "calm",
+     "gaze": "camera",
+     "state": "normal",
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person bows.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "bow",
+       "max_deg": 35
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "style": "anime"
+}

@@ -1,5 +1,5 @@
 # make_after.py - the test after form "agdon" (仮, for a different-model transform): the felt rabbit doll
-# runs/splat_test/agdon.spz (65,536 points) fitted into ichigo's proxy in a provisional "werewolf" shape
+# inputs/splat_test/agdon.spz (65,536 points) fitted into ichigo's proxy in a provisional "werewolf" shape
 # (shape key "after": arms 25 % longer, legs 15 % longer, shoulders 2 cm wider each side).
 #   blender -b CLIP.blend --python make_after.py [-- YAW_DEG]   (agdon: -90 = front)
 import bpy, os, sys, math
@@ -7,7 +7,7 @@ import numpy as np
 from mathutils import Quaternion, Matrix
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SPZ = os.path.normpath(os.path.join(HERE, "..", "..", "..", "runs", "splat_test", "agdon.spz"))  # anim\runs\splat_test
+SPZ = os.path.normpath(os.path.join(HERE, "..", "..", "..", "inputs", "splat_test", "agdon.spz"))  # anim\runs\splat_test
 YAW = float(sys.argv[sys.argv.index("--") + 1]) if "--" in sys.argv else 0.0
 SA = next(o for o in bpy.data.objects if "mouth_inputs" in o.keys())
 PA = next(n for n in SA.modifiers["splat_bind"].node_group.nodes
