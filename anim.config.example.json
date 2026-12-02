@@ -1,0 +1,17 @@
+{
+  "_note": "この PC だけの置き場所。anim.config.json という名前で写して、変えたい行だけ残す（ない行は既定値）。git には anim.config.json を入れない。環境変数が同じ名前であればそちらが勝つ。確かめ方: python tools\\paths.py",
+  "BLENDER_EXE": "D:\\claude\\tools\\blender-5.3\\blender-5.3.0-windows-x64\\blender.exe",
+  "ANIM_DEFAULT_TARGET": "D:\\claude\\result\\models\\たいまつ探検家\\anim\\たいまつ探検家_歩き.blend",
+  "HF_HOME": "D:\\claude\\work\\hf-home",
+  "KIMODO_VENV": "D:\\claude\\anim\\kimodo-venv",
+  "MINGW_BIN": "D:\\claude\\tools\\mingw64\\bin",
+  "GPU_RUN": "D:\\claude\\tools\\gpu-run.ps1",
+  "GPU_LOG_DIR": "D:\\claude\\logs\\gpu-run",
+  "AUDIO_STUDIO_DIR": "D:\\claude\\tools\\audio-studio-mcp",
+  "NOTES_DIR": "G:\\マイドライブ\\動画の付箋",
+  "EMB_CACHE_DIR": "D:\\claude\\anim\\emb_cache",
+  "TMR_DB_DIR": "D:\\claude\\anim\\tmr_db",
+  "UV_CACHE_DIR": "D:\\claude\\work\\uv-cache",
+  "MINGIT_CMD": "D:\\claude\\tools\\mingit\\cmd",
+  "PYTHON310": "C:\\Users\\<ユーザー名>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe"
+}

@@ -1,0 +1,1 @@
+foreach($s in 1,2,3){ & D:\claude\anim\tools\run_cached.ps1 -Out "D:\claude\anim\motions\run_jump_dance_seed$s\run_jump_dance" -PromptFile D:\claude\anim\motions\run_jump_dance_seed0\prompt.txt -Duration "2.5 2 5.5" -Seed "$s" }

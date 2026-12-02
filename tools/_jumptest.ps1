@@ -1,0 +1,3 @@
+powershell -NoProfile -ExecutionPolicy Bypass -File D:\claude\anim\tools\encode_prompts.ps1 -List D:\claude\anim\prompts\jump_test.txt -NoSync
+& D:\claude\anim\tools\run_cached.ps1 -Out D:\claude\anim\motions\run_leap_dance_seed0\run_leap_dance -PromptFile D:\claude\anim\motions\run_leap_dance_seed0\prompt.txt -Duration "2.5 3 4.5" -Seed "0"
+& D:\claude\anim\tools\run_cached.ps1 -Out D:\claude\anim\motions\jump_only_seed0\jump_only -PromptFile D:\claude\anim\motions\jump_only_seed0\prompt.txt -Duration "4" -Seed "0"
